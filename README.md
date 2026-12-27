@@ -8,7 +8,7 @@
 
 ## ダウンロード
 
-ZIP は[リリース](https://github.com/sibucho86/tsugite-maze-modules/releases)にあります。1台に1つで、名前は `tsugite-<モジュールの名前>-v<バージョン>.zip` です。それぞれのモジュールのページのボタンからもダウンロードできます。
+ZIP は[リリース](https://github.com/sibucho86/tsugite-maze-modules/releases)にあります。1台に1つで、名前は `tsugite-<モジュールの名前>-v<バージョン>-<規格の稿>.zip`（例：`tsugite-kettle-v0.2-draft7.zip`）です。同じモジュールの ZIP がいくつかあるときは、いちばん新しいリリースのものを使ってください。名前に規格の稿が付いていない ZIP には、前の形の軸受キャップが入っています。そのまま使えます。それぞれのモジュールのページのボタンからもダウンロードできます。
 
 | ZIP の中身 | |
 |---|---|
